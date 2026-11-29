@@ -19,6 +19,7 @@ export const LIBRARY_CATEGORIES = [
   { id: 'policies', label: 'Policies (refunds, POPIA)' },
   { id: 'replies', label: 'Ready-made replies' },
   { id: 'product-guide', label: 'MerchOS product guide' },
+  { id: 'selling', label: 'Winning new sellers' },
 ] as const;
 export type LibraryCategory = (typeof LIBRARY_CATEGORIES)[number]['id'];
 export const isCategory = (v: unknown): v is LibraryCategory => LIBRARY_CATEGORIES.some((c) => c.id === v);

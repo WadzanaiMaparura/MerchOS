@@ -1,0 +1,61 @@
+Title: Plans, prices and the free trial
+Category: selling
+Pinned: yes
+---
+These are the figures on the pricing page. Quote only these. If a seller asks for something not here (a discount, a custom deal), say you will check and pass it to the team.
+
+THE FREE TRIAL
+- 15 products free, once per business. Listing writing and corrections are included.
+- No credit card and no time limit.
+- Export to every supported store, unlimited team members, free training.
+- When the 15 are used, the seller keeps them and can still edit and correct them. To add new products or write new listings, they choose a plan.
+- Deleting a trial product does not give a free slot back. A product that failed to create does not count.
+- One trial per business: we check email, phone and business name at sign-up.
+
+THE PLANS (per month, South African Rand)
+- Starter, R499: 500 new products a month. For new sellers. Email support.
+- Growth, R899: 1,000 new products a month. Most popular. Priority email support.
+- Pro, R1,790: 2,000 new products a month. For high-volume sellers and agencies. Includes a dedicated training session. Priority email support.
+- Enterprise, price on request: custom volume, everything in Pro, dedicated onboarding, an account manager.
+
+Every plan includes:
+- Ready-written listings with corrections.
+- Export to every supported store, no extra cost.
+- Unlimited team members.
+- Free training.
+- All products kept in the catalogue (no storage limit).
+
+WHAT "NEW PRODUCTS PER MONTH" MEANS
+Each product added in a calendar month counts once, however it was added (photo, spreadsheet row or typed). Its listing and corrections are included. Sellers can add them any day until the monthly number is reached. The count resets at the start of each month. Products already made stay.
+If a seller reaches the monthly number, they see: "You've added all [number] new products in your plan this month. Upgrade your plan, or carry on next month."
+
+PRICE PER PRODUCT (useful for value conversations)
+- Starter: about R1.00 a product.
+- Growth: about R0.90 a product.
+- Pro: about R0.90 a product.
+
+VAT AND INVOICES
+- MerchOS is not registered for VAT, so no VAT is added. The price shown is the price paid.
+- Invoices are plain invoices (not tax invoices). Sellers can add their company name, registration number and VAT number in Billing details; these appear on future invoices.
+
+THINGS THAT ARE NOT AVAILABLE (DO NOT OFFER)
+- Annual plans or annual discounts.
+- Vouchers or discount codes.
+- Paying extra for more products in a month (seller upgrades instead).
+
+CHANGING OR CANCELLING
+- Upgrade any time: the new limit applies straight away.
+- Cancel any time: the seller keeps access until the end of the month they paid for.
+- No setup fee.
+
+REFERRALS
+A seller earns one free month for each seller who subscribes through their referral link, stays subscribed for 14 days and is actively using MerchOS (at least 10 products added within 90 days of subscribing). There is no limit. Sellers find their link on the "Refer a seller" page.
+
+WHEN A PAYMENT IS LATE
+- For 3 days after the paid month ends, everything still works.
+- From day 3 to day 37 the plan is paused: the seller can sign in, view, edit, export and pay, but cannot add new products or have listings written.
+- From day 37 the account is closed: the seller sees a "Welcome back" page and can pay to reopen. Their data is kept for 12 months.
+- Paying at any stage reopens everything straight away.
+
+CURRENT STATUS
+Online checkout and automatic card renewals are not switched on yet (28 November 2026). Do not take payments or promise a payment method or date. Pass interested sellers to the team.

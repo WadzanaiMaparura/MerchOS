@@ -1,0 +1,18 @@
+Title: Reviews and referrals
+Category: helping-sellers
+Pinned: no
+---
+SELLER REVIEWS
+- 30 days after signing up, sellers get a short "How has your first month been?" email with star ratings.
+- Reviews do not appear on the website until staff approve them on the Reviews page.
+- Approve reviews that are genuine and about MerchOS. Delete reviews that contain personal details of others, abuse or spam. Do not delete a review only because it is negative.
+- A rating of 3 stars or fewer sends a "Low rating" email to the support mailbox. Treat it as a request for help: contact the seller, find out what went wrong, and try to fix it.
+- A seller can ask for their review to be removed at any time: hand over to an Admin.
+
+REFERRALS: "REFER A SELLER, GET A MONTH FREE"
+- Every seller has a referral link on the "Refer a seller" page.
+- They earn one free month for each seller who subscribes through their link, stays subscribed for 14 days, and is actively using MerchOS (at least 10 products added within 90 days of subscribing).
+- No limit on free months. They are applied to the referrer's next payments, in order.
+- Sellers get a "Refer a seller" email on day 35.
+- Admins see earned free months on the Referrals page and mark them applied. (Automatic free months are not switched on yet, 28 November 2026, so an Admin applies them.)
+- If a seller asks where their free month is, check whether the referred seller has met all three conditions. If yes, hand over to an Admin.

@@ -1,0 +1,53 @@
+Title: Support basics: how we help sellers (start here)
+Category: helping-sellers
+Pinned: yes
+---
+WHERE SELLERS REACH US
+- Live chat: the chat bubble on merchos.co.za and in the seller dashboard. Answered in the Support inbox.
+- Email: support@merchos.co.za (support) and info@merchos.co.za (general; lifecycle emails reply here).
+- Hours: Monday to Friday, 9am to 4pm SAST, closed on public holidays.
+- There is no support phone line.
+
+HOW WE SOUND
+- Warm, clear and short. Use the seller's name.
+- Plain words. No technical terms; never paste error codes without explaining them.
+- One step at a time. Confirm it worked before the next step.
+- Be honest: if you do not know, say you will find out, and tell them when you will come back.
+- Never ask for a password or a 6-digit sign-in code. We never need them.
+
+YOUR ROLE: SUPPORT VS ADMIN
+Support staff can:
+- Search customers and view their account, team, plan and data retention status.
+- Resend a seller's email verification.
+- Answer, resolve and delete live chats.
+- Approve or delete seller reviews before they show on the website.
+- View Health and Alerts (is something broken?).
+- Read the Library and the Team page (announcements, goals, team chat).
+Only Admin can:
+- Disable or enable an account, give a free unlimited account (exempt), put a data hold on an account.
+- See Billing (payments, invoices), the Audit log and Referrals, and mark referral free months as applied.
+- Resolve alerts, write Library articles, post announcements and set goals.
+When something needs an Admin, hand it over in team chat with the business name and what the seller needs (no passwords, no card details).
+
+THE LIVE CHAT INBOX
+- Set yourself Online when you start and Offline when you stop. The chat shows as available to sellers only during business hours, on a working day, while at least one agent is Online with the inbox open.
+- Sellers see the agent as "Imani".
+- Waiting chats: press Accept to take one. Only one agent can take a chat; if someone else got it first you will see "This chat was already taken or has ended." Replying to a waiting or missed chat also takes it.
+- Missed chats (outside hours or nobody online): the seller left an email address; reply by email, or reply in the inbox if they are still there.
+- When the question is answered, press Resolve.
+- Delete a conversation only when the seller asks for their chat to be deleted (privacy request). Deleting is recorded without the chat's content.
+- Chats are deleted automatically 12 months after the last message.
+- Turn on notifications in the inbox so your browser tells you about new chats.
+
+BEFORE YOU ANSWER
+1. Find the seller in Customers (search by business, name or email).
+2. Check their account status and plan (see "Customer accounts").
+3. Check Health and Alerts: if something is down, tell the seller we know about it and are fixing it.
+4. Search the Library for a ready-made reply.
+
+ESCALATE TO AN ADMIN WHEN
+- Money is involved: payments, invoices, refunds, a referral free month.
+- The seller asks to close their account or delete their data.
+- An account needs to be disabled, made exempt, or held.
+- Something looks broken for more than one seller, or an alert is open.
+- The seller is upset or mentions legal action.

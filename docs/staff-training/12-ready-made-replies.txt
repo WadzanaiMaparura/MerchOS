@@ -1,0 +1,50 @@
+Title: Ready-made replies (copy, then personalise)
+Category: replies
+Pinned: yes
+---
+Replace the parts in [brackets]. Always add the seller's name and check the facts for their account first.
+
+1. FIRST REPLY (CHAT)
+Hi [name], thanks for getting in touch. I'm happy to help. Could you tell me a bit more about what happened?
+
+2. NOT SURE YET, CHECKING
+Thanks, [name]. Let me check that for you. I'll come back to you by [time or day].
+
+3. CODE NOT ARRIVING
+Sorry about that, [name]. Please check your spam or junk folder for an email from MerchOS. Codes only work for a short time, so if it's been a while, please ask for a new one. If it still hasn't arrived in 10 minutes, let me know and I'll look into it.
+
+4. FORGOT PASSWORD
+No problem, [name]. On the sign-in page, choose "Forgot password" and enter your email. We'll email you a 6-digit code so you can choose a new password. For your safety, please never share your password or codes with anyone, including us.
+
+5. FREE TRIAL USED UP
+Hi [name], you've used your 15 free products, so adding new products and writing new listings now needs a plan. Your 15 products are safe, and you can still edit and correct them. Our plans start at R499 a month for 500 new products. Would you like me to explain which plan fits best?
+
+6. MONTHLY LIMIT REACHED
+Hi [name], you've added all the new products in your plan this month. You can upgrade on the Billing page (the new limit applies straight away), or carry on next month when your count resets.
+
+7. PLAN PAUSED
+Hi [name], your plan is paused because the last payment didn't go through. Your products are safe, and you can still view, edit and export them. Once you pay on the Billing page, you can add products and write listings again straight away.
+
+8. IMAGES MISSING AFTER IMPORT
+Hi [name], the image links in an export file work for 7 days. If the file was imported later than that, the store couldn't fetch the images. Please export the products again and import the new file, and the images will come through.
+
+9. MAKRO OR AMAZON
+Hi [name], thanks for asking. Makro and Amazon South Africa are coming soon. Today MerchOS makes files for Takealot, Shopify and WooCommerce. I'll make sure we let you know when they're ready.
+
+10. SIGN-UPS NOT OPEN YET
+Hi [name], thank you for your interest in MerchOS! We're getting ready to open sign-ups. Can I take your name, business name, email and the stores you sell on? We'll contact you as soon as you can start, and we'd love to book you into our free training.
+
+11. SOMETHING IS DOWN
+Hi [name], thanks for letting us know. We're aware of a problem with [what is affected] and the team is fixing it. Your products and data are safe. I'll update you as soon as it's working again.
+
+12. HANDING OVER TO A COLLEAGUE
+Thanks, [name]. This needs a colleague who can [what they will do]. I've passed it on with all the details, so you won't need to repeat yourself. We'll get back to you by [time or day].
+
+13. DELETION OR PRIVACY REQUEST
+Thank you, [name]. I've passed your request to delete [what] to our team. We'll confirm by email once it's done. If you have questions, you can also write to privacy@merchos.co.za.
+
+14. REFUND REQUEST
+Thank you for telling us, [name], and I'm sorry it hasn't worked out. I've passed your request to our team, who will look at it and reply to you by email.
+
+15. CLOSING A CHAT
+Is there anything else I can help you with today, [name]? Thanks for using MerchOS, and have a great day.

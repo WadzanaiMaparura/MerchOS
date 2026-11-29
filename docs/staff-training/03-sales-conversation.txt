@@ -1,0 +1,59 @@
+Title: The sales conversation: questions, demo and objections
+Category: selling
+Pinned: no
+---
+Goal of a first conversation: understand how they list today, show them the time they would save, and book them into free training.
+
+1. QUESTIONS TO ASK FIRST
+Listen more than you talk. These tell you whether MerchOS fits and which plan.
+- Where do you sell today? (Takealot, your own Shopify or WooCommerce shop, others?)
+- How many products do you list in a normal month? How many new ones?
+- Where does your product information come from? (supplier price lists, PDFs, photos, your own spreadsheet)
+- Who does the listing work today, and how long does a batch take?
+- Have listings been rejected? Why?
+- Do you list for other businesses (agency)?
+
+2. MATCHING A PLAN
+- Under 500 new products a month: Starter.
+- 500 to 1,000: Growth.
+- 1,000 to 2,000, or an agency: Pro.
+- More than 2,000, or special needs: Enterprise (pass to the team for a quote).
+- Not sure yet: start with the free trial (15 products). The plan can change later.
+
+3. A SHORT DEMO (10 MINUTES)
+Use a real product of theirs if you can.
+1. Add the product (or upload their supplier file).
+2. Press "Write my listing" and show the title, description, bullet points and category appearing.
+3. Show that every field can be corrected before approving.
+4. Open Exports: choose Takealot, Shopify or WooCommerce, press Check, show the Ready / Needs fixing list, download the file.
+5. Point out: one product record, every store, no retyping.
+Keep it about their time and their rejections, not about technology.
+
+4. COMMON OBJECTIONS AND HONEST ANSWERS
+"It's too expensive."
+Work it out together: R499 for 500 new products is about R1 a product. Ask how long one listing takes them today and what that hour is worth. Offer the free trial so they can see the result on their own products first.
+
+"I already have a person who does listings."
+MerchOS makes that person faster: they review and correct instead of writing from scratch, and the store files are built for them. Team members are free, so the whole team can use it.
+
+"Will Takealot accept the listings?"
+MerchOS checks each product against the store's rules before export and tells the seller exactly what to fix. That reduces rejections. Never promise that every listing will be accepted.
+
+"Do you do Makro / Amazon?"
+Not yet. They are coming. Today we make files for Takealot, Shopify and WooCommerce. Do not give a date.
+
+"Can it upload straight into my store?"
+Not yet. The seller downloads the file and imports it in a few clicks. We show them how in training.
+
+"Is my data safe?"
+Data is stored with Amazon Web Services in Ireland (EU), encrypted. We do not sell personal information. Sellers can ask for their data to be deleted. See the policies article for details.
+
+"I want to think about it."
+That's fine. Offer the free trial (no card, no time limit) and the free training session so they can decide with their own products.
+
+5. CLOSING THE CONVERSATION
+Agree on one next step before you end:
+- Book them into free training (weekly online session, or a one-on-one online or in person).
+- Or start the free trial (when sign-ups are open).
+- Or, for Enterprise, take the details and pass them to the team.
+Write down what you agreed and follow up when you said you would.

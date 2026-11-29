@@ -1,0 +1,51 @@
+Title: MerchOS in one page (start here)
+Category: selling
+Pinned: yes
+---
+Read this first. Everything else in the Library builds on it.
+
+WHAT MERCHOS IS
+MerchOS turns a seller's product information (supplier spreadsheets, PDFs, photos, or typed details) into finished marketplace listings, then makes the upload file for each store they sell on.
+
+The seller adds a product. MerchOS writes the title, description, bullet points, attributes and category. The seller checks and corrects them. MerchOS then builds the import file for the store.
+
+WHO IT IS FOR
+- Online sellers in South Africa who list on Takealot and run their own Shopify or WooCommerce shop.
+- Businesses with many products, or products that change often (new stock from suppliers every month).
+- Agencies that list products for several clients.
+
+THE PROBLEM WE SOLVE
+Sellers get product details in messy forms: supplier PDFs, WhatsApp photos, Excel files. Turning that into a listing that a marketplace accepts takes hours per batch: cleaning the data, writing titles and descriptions, finding the right category, filling in each store's upload sheet. Listings get rejected for missing or wrong fields.
+
+WHAT THE SELLER GETS
+- Ready-written listings: title, description, bullet points, attributes and category, written for them. Corrections are included.
+- One product record, many stores: the same product becomes a Takealot loadsheet, a Shopify product CSV or a WooCommerce product CSV, without retyping.
+- Checks before upload: each product is marked Ready or Needs fixing against the store's rules, with plain reasons.
+- Import from what they already have: CSV, Excel, PDF or product photos, with duplicate detection.
+- Unlimited team members on every plan.
+- Free training, even before they pay.
+
+STORES WE SUPPORT TODAY
+- Takealot: loadsheet (Excel or CSV) for one Takealot category at a time.
+- Shopify: product CSV for Products > Import.
+- WooCommerce: product CSV for the built-in importer.
+- Makro and Amazon South Africa: coming. Do not promise a date.
+
+HOW IT WORKS (THE SELLER'S DAY)
+1. Add products: upload a supplier file or photos, or create a product by hand.
+2. Press "Write my listing". MerchOS writes the listing in under a minute.
+3. Review: check every field, correct anything, approve.
+4. Export: on the Exports page, choose the store and the products, press Check, then download the file and import it in the store.
+
+WHAT MERCHOS DOES NOT DO
+- It does not set prices, stock or lead times on the marketplace. The seller manages those in the store (prices and stock can be included in Shopify and WooCommerce files).
+- It does not upload to the store automatically yet. The seller downloads the file and imports it.
+- It does not guarantee a marketplace will accept every listing. It checks against the store's rules so far fewer are rejected.
+
+CURRENT STATUS (UPDATE THIS SECTION WHEN IT CHANGES)
+As of 28 November 2026:
+- New sign-ups are closed on merchos.co.za while we finish preparing for launch.
+- Online payment (checkout) is not switched on yet.
+- The free trial limit (15 products) is switched on.
+- Makro and Amazon exports are not available yet.
+If someone wants to start now, take their details and tell them we will contact them when sign-ups open. Pass the lead to the team (see "From interested to signed up").

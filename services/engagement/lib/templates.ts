@@ -29,7 +29,8 @@ export interface RenderedEmail {
   text: string;
 }
 
-const MARKETPLACES = 'Takealot, Makro, Amazon, Shopify and WooCommerce';
+// Stores MerchOS makes export files for today (Makro and Amazon are coming).
+const MARKETPLACES = 'Takealot, Shopify and WooCommerce';
 
 function render(subject: string, preheader: string, body: string, unsubscribeUrl?: string): RenderedEmail {
   const html = plainEmail({ preheader, body, ...(unsubscribeUrl ? { unsubscribeUrl } : {}) });

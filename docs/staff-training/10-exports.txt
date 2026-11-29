@@ -1,0 +1,46 @@
+Title: Exports: Takealot, Shopify and WooCommerce files
+Category: product-guide
+Pinned: no
+---
+HOW AN EXPORT WORKS
+1. On the Exports page, choose where the file is for: Takealot, Shopify or WooCommerce. (Makro and Amazon show "Coming soon".)
+2. Tick the products, up to 500 at a time. Sellers can also tick products on the Products page and press "Export selected".
+3. Choose the settings for that store.
+4. Press Check. Each product shows Ready or Needs fixing, with the reason.
+5. Download the file. If some products need fixing, they can download the ready ones now and the rest later.
+6. Import the file in the store.
+Earlier exports are listed under "Earlier exports" and can be downloaded again for 90 days.
+
+IMAGE LINKS: THE 7-DAY RULE
+The file contains links to the product images, and the store downloads them during the import. These links work for 7 days. If the seller imports later than that, the images will not come through: they simply export again.
+
+TAKEALOT
+- Makes a Takealot loadsheet (Excel or CSV) for ONE Takealot category per file.
+- The seller types the lowest-level Takealot category with its number in brackets, for example: Accessories->Eyewear (29451).
+- The seller uploads the loadsheet in the Takealot Seller Portal.
+
+SHOPIFY
+- Makes a product CSV for Shopify: Products > Import.
+- Settings: products arrive as Draft (recommended, so they can check them) or Active.
+- Shopify category: optional, chosen from Shopify's official list next to each product. MerchOS remembers it.
+- Re-importing the same product updates it in Shopify rather than adding a copy.
+- In Shopify, tick "Overwrite products with matching handles" when updating.
+
+WOOCOMMERCE
+- Makes a product CSV for WooCommerce: Products > Import.
+- Settings: Draft or Published, and the store's weight and size units. These MUST match the store's settings (WooCommerce > Settings > Products), because WooCommerce copies the numbers as they are.
+- Category: typed per product, with ">" between levels, for example: Kitchen > Mugs. If left empty, MerchOS uses its own category.
+- To update existing products, tick "Update existing products" in the importer (matched by SKU).
+
+OPTIONAL: SHOWING THE RRP
+Sellers can tick "Show the RRP as the was-price" so the store shows it struck through when it is higher than their price.
+
+COMMON "NEEDS FIXING" REASONS
+- No title, no SKU or no price (Shopify would list it at R0.00): add them on the product.
+- The same SKU used by two products in one file: change one of them.
+- Takealot: "Choose the Takealot category, including its number in brackets."
+- Shopify: the saved category is not in Shopify's list: choose it again.
+Notes (not blocking):
+- The barcode is not a valid EAN/UPC (check digit wrong): it is exported as a plain barcode. Ask the seller to check it.
+- No images, or no weight (weight-based shipping will not work).
+- The sale is not on today: Shopify gets the normal price, because Shopify cannot schedule a sale from a file.

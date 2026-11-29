@@ -1,0 +1,42 @@
+Title: Privacy, data deletion, cancellations and refunds
+Category: policies
+Pinned: yes
+---
+The full privacy policy is on merchos.co.za/privacy. These are the points sellers ask about most.
+
+PRIVACY
+- We collect: name, email, company name, marketplace account information, usage information and live chat messages.
+- We do not sell personal information.
+- Data is stored with Amazon Web Services in the EU (Ireland), encrypted.
+- Privacy questions and requests: privacy@merchos.co.za.
+
+HOW LONG WE KEEP DATA
+- While the seller uses MerchOS: everything is kept.
+- Paid plan ended: the account closes 37 days after the last paid day; data is kept 12 more months, then deleted.
+- Never subscribed: deleted 12 months after the last sign-in.
+- A warning email goes out 30 days before any deletion.
+- Live chats: deleted 12 months after the last message.
+- Invoices and payment records: kept 6 years (South African tax law).
+- Approved reviews stay on the website; a seller can ask for theirs to be removed.
+- Deleted data leaves our backups within 35 days.
+
+DELETION REQUESTS
+- "Delete my chat": you may delete the conversation in the Support inbox.
+- "Delete my account or data", or "remove my review": thank them, confirm the business and email, and hand over to an Admin. Do not delete anything else yourself.
+- "Keep my data, I'm coming back": hand over to an Admin to put a data hold on the account.
+
+CANCELLING A PLAN
+- Sellers can cancel any time. They keep access until the end of the month they paid for.
+- After that their products stay safe (see "Customer accounts" for the payment stages) and they can come back by paying.
+
+REFUNDS
+We do not have a written refund policy yet. Do not promise or refuse a refund. Thank the seller, note the reason, and hand over to an Admin.
+
+INVOICES AND VAT
+- MerchOS is not VAT registered, so no VAT is charged and invoices are not tax invoices.
+- Sellers add company details and a VAT number in Billing details; these show on future invoices only.
+- Invoices can be downloaded from the Billing page once paid. Invoice questions go to an Admin.
+
+EMAILS AND UNSUBSCRIBING
+- Rating, referral and win-back emails have an unsubscribe link; sellers can stop them any time.
+- Account emails (security codes, payment notices, data warnings) are always sent.

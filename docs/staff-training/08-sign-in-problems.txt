@@ -1,0 +1,34 @@
+Title: Fixing sign-in, verification and password problems
+Category: helping-sellers
+Pinned: no
+---
+Never ask for a password or a 6-digit code. If a seller sends one, ask them to change their password.
+
+"I DIDN'T GET MY CODE" (SIGN-UP OR SIGN-IN)
+1. Ask them to check spam or junk, and search for an email from MerchOS (noreply@merchos.co.za).
+2. Check the email address is spelled correctly (look them up in Customers).
+3. Codes expire. Ask them to request a new one.
+4. Not verified on the customer page: press "Resend verification email".
+5. Still nothing after 10 minutes: hand over to an Admin with the email address.
+
+"INVALID EMAIL OR PASSWORD. PLEASE TRY AGAIN."
+- Check they are using the email they signed up with (search Customers).
+- Ask them to use "Forgot password" on the sign-in page: they get a 6-digit code by email and choose a new password.
+- If the account shows Disabled, it was switched off on purpose. Do not explain the reason from the Audit log; hand over to an Admin.
+
+"YOUR ACCOUNT HAS BEEN TEMPORARILY LOCKED"
+After several wrong passwords the sign-in page asks them to wait 15 minutes. Ask them to wait, then use "Forgot password" if they are unsure of it.
+
+"INVALID OR EXPIRED VERIFICATION CODE. PLEASE TRY AGAIN."
+This shows on the code screen after sign-in. It means the code was wrong or too old, or the page was reloaded. Ask them to go back to sign in again and use the newest code from their email.
+
+"AN ACCOUNT WITH THIS EMAIL ALREADY EXISTS"
+They already have an account. Ask them to sign in, or use "Forgot password". If they signed up but never confirmed, signing up again sends a fresh code.
+
+TEAM MEMBER CANNOT GET IN
+- Only the business owner can invite people (Settings > Team).
+- Ask the owner to check the email address and invite again.
+- If the invitation failed, the owner sees "Failed to send invitation. Please try again."
+
+SIGN-UPS ARE CLOSED
+While sign-ups are closed (28 November 2026), new sellers cannot create an account. Take their details and pass them to the team.

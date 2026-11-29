@@ -1,0 +1,34 @@
+Title: What we can and cannot promise
+Category: selling
+Pinned: yes
+---
+Our reputation depends on saying only what is true. If you are not sure, say "Let me check and come back to you", and ask the team.
+
+YOU CAN SAY
+- MerchOS writes the title, description, bullet points, attributes and category for each product, and the seller checks and corrects them.
+- It makes upload files for Takealot, Shopify and WooCommerce.
+- It checks products against each store's rules before export.
+- Sellers can import from CSV, Excel, PDF or product photos.
+- The free trial is 15 products, no card, no time limit.
+- Team members are unlimited on every plan.
+- Training is free, even before they pay.
+- Prices are in Rand with no hidden fees, and no VAT is added.
+- Data is stored in the EU (Ireland), encrypted, and we do not sell personal information.
+
+DO NOT SAY (NOT TRUE TODAY)
+- That MerchOS works with Makro or Amazon. They are coming; there is no date.
+- That listings are uploaded to the store automatically. The seller downloads and imports the file.
+- That every listing will be accepted by the marketplace, or "passes validation every time".
+- Specific time savings as a fact ("saves 40 hours a week"). Say "most sellers save hours on every batch" and let them see it in the trial.
+- Any figures or customer quotes from the website's sample dashboard picture or sample reviews. Some are placeholders until real reviews are approved.
+- Discounts, annual plans, vouchers or free extra products. None exist. Pass special requests to the team.
+- A launch date or payment date. Pass to the team.
+
+WORDS TO USE
+- Say "ready-written listings" and "MerchOS writes the listing".
+- Talk about results: time saved, fewer rejections, one record for every store.
+
+PERSONAL INFORMATION
+- Only collect what you need to follow up: name, business name, email, phone, the stores they sell on.
+- Do not share one seller's information with another.
+- Do not paste personal details into team chat or announcements.

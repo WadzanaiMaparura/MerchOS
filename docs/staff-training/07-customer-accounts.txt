@@ -1,0 +1,40 @@
+Title: Customer accounts: statuses, plans and payment stages
+Category: helping-sellers
+Pinned: no
+---
+Open the seller in Customers. Three things tell you most of what you need.
+
+1. ACCOUNT STATUS
+- Active: can sign in and use MerchOS normally.
+- Not verified: signed up but never entered the 6-digit email code. Support can resend the verification email from the customer page.
+- Profile incomplete: confirmed their email but has not finished the business profile. Ask them to sign in and complete it.
+- Disabled: switched off by an Admin (the reason is in the Audit log). Disabling affects every person in that business. Only an Admin can enable it again.
+
+2. PLAN
+- Not started: has an account but has not created a product yet.
+- Trial: on the free trial (15 products).
+- Paid: on a paid plan.
+- Exempt: a free unlimited account (internal or agreed by management). Never limited and never deleted automatically.
+
+3. PAYMENT STAGE (PAID SELLERS)
+Worked out from the date the paid month ends.
+- Paid: more than 7 days left.
+- Due soon: the last 7 days of the paid month.
+- Grace: up to 3 days after the end. Everything still works.
+- Paused: day 3 to day 37 after the end. The seller can sign in, view, edit, export and pay, but cannot add new products or have listings written. They see: "Your plan is paused because the last payment was not made. Your products are safe. Pay on the Billing page to add products and write listings again."
+- Closed: from day 37. The seller only sees the "Welcome back" page and can pay to reopen. Data is kept for 12 months.
+- Paying at any stage reopens everything straight away.
+- From day 90 after the end, a returning seller may be offered 50% off their first month back, for 14 days, once.
+(The payment reminder and pause emails are not switched on yet, 28 November 2026.)
+
+DATA RETENTION ON THE CUSTOMER PAGE
+The page shows whether a deletion is planned, the date and the reason, and whether the 30-day warning was sent.
+- Paid then stopped: deleted 12 months after the account closed.
+- Never paid: deleted 12 months after the last sign-in.
+- The seller always gets a warning email 30 days before. Nothing is deleted without it.
+- Never deleted automatically: exempt accounts and accounts on a data hold.
+- Disabled accounts are never deleted automatically; after 12 months staff are asked to decide.
+If a seller wants to keep their data longer (for example they are coming back), ask an Admin to put a data hold on the account.
+
+WHAT EVERY ACTION LEAVES BEHIND
+Every staff action on a customer (resend verification, disable, enable, exempt, hold) is recorded in the Audit log with who, when and why. Always give a clear reason.

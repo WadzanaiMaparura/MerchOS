@@ -1,0 +1,44 @@
+Title: From interested to signed up: the seller's first week
+Category: selling
+Pinned: no
+---
+What happens after a seller says yes, and how to help them through it.
+
+1. SIGNING UP (WHEN SIGN-UPS ARE OPEN)
+- The seller goes to merchos.co.za and chooses "Start free" (or a plan on the pricing page).
+- They enter their details and receive a 6-digit code by email to confirm the email address.
+- Their first sign-in turns on email codes for security: from then on, each sign-in asks for a 6-digit code sent to their email.
+- They complete their business profile.
+Sign-ups are currently closed (28 November 2026). Until they open, take the seller's details and pass them to the team.
+
+2. THE FIRST PRODUCTS
+- Easiest start: upload a supplier spreadsheet or PDF on the Imports page, or create one product by hand on Products > New product and tick "Write my listing".
+- Tip for sellers: add the barcode (EAN) when they have it. Marketplaces ask for it and it helps avoid duplicate listings.
+
+3. EMAILS THE SELLER RECEIVES
+- At sign-up: "Welcome to MerchOS, your free trial has started".
+- Day 2: "Three ways to save hours with MerchOS".
+- Day 5: "Book your free MerchOS training".
+- On first payment: "Thank you for subscribing to MerchOS".
+- Day 30: a short "How has your first month been?" rating email.
+- Day 35: "Refer a seller, get a month free".
+Sellers can unsubscribe from the marketing emails (rating and referral). Account emails, such as security codes and data warnings, are always sent.
+
+4. FREE TRAINING
+- Weekly online group session, or a one-on-one session online or in person, arranged on a call.
+- Pro and Enterprise include a dedicated session.
+- In training we show them how to upload their products to every store they sell on.
+
+5. INVITING THEIR TEAM
+The business owner invites team members in Settings > Team, by email, as Viewer, Editor or Admin. Only the owner can invite. There is no limit or cost.
+
+6. ENTERPRISE AND PARTNERSHIP LEADS
+- Enterprise enquiries come through the contact page ("Contact us" on Enterprise). Pass them to the team with: business name, contact person, monthly product volume, stores they sell on.
+- Partnerships: partners@merchos.co.za.
+
+CONTACT ADDRESSES
+- General: info@merchos.co.za
+- Support: support@merchos.co.za
+- Partnerships: partners@merchos.co.za
+- Privacy: privacy@merchos.co.za
+- Hours: Monday to Friday, 9am to 4pm SAST, closed on public holidays.

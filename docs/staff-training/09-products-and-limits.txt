@@ -1,0 +1,39 @@
+Title: Products, "Write my listing" and limit messages
+Category: helping-sellers
+Pinned: no
+---
+HOW A PRODUCT GETS ITS LISTING
+1. The seller creates a product (Products > New product), or imports a file (spreadsheet, PDF, photos) on the Imports page.
+2. They press "Write my listing". MerchOS writes the title, description, bullet points, attributes, category and search keywords. It takes up to a minute.
+3. The product moves to Review. Every suggestion can be approved, corrected or written again.
+4. When happy, they export it (see "Exports").
+
+"WRITE MY LISTING" DID NOT WORK
+- Ask them to wait a minute and refresh the product page; it may still be finishing.
+- If the product is back in Draft with an error, ask them to press "Write my listing" again.
+- Better input gives a better listing: a clear product name, brand, and any details from the supplier (size, material, capacity). A barcode helps too.
+- If it fails again, check Health and Alerts. If nothing is reported, hand over to an Admin with the business name and product name.
+
+LIMIT MESSAGES AND WHAT THEY MEAN
+"Your free trial of 15 products is used up. Subscribe to continue."
+The free trial is finished. They keep their 15 products and can edit and correct them. To add more, they need a plan. Deleting products does not give trial slots back.
+
+"This product is not part of your free trial. Subscribe to generate content for more products."
+They tried to have a listing written for a product outside their 15 trial products.
+
+"You've added all [number] new products in your plan this month. Upgrade your plan, or carry on next month."
+The monthly allowance is used. They can upgrade (the new limit applies straight away) or wait for the next month.
+
+"Your plan is paused because the last payment was not made..."
+See "Customer accounts" (payment stages). They can still view, edit and export. Paying reopens everything.
+
+"Add a card to start your free trial."
+Not in use today. If a seller sees it, hand over to an Admin.
+
+IMPORTS
+- Supported: CSV, Excel, PDF, ZIP, product photos.
+- MerchOS spots duplicates during import.
+- When a trial seller imports more than they have left, MerchOS creates what fits and reports the rest as blocked.
+
+STOCK
+Stock comes from the Inventory page. Exports use the Inventory figure for each SKU when there is one.
