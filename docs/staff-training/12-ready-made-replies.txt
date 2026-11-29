@@ -28,8 +28,8 @@ Hi [name], your plan is paused because the last payment didn't go through. Your 
 8. IMAGES MISSING AFTER IMPORT
 Hi [name], the image links in an export file work for 7 days. If the file was imported later than that, the store couldn't fetch the images. Please export the products again and import the new file, and the images will come through.
 
-9. MAKRO OR AMAZON
-Hi [name], thanks for asking. Makro and Amazon South Africa are coming soon. Today MerchOS makes files for Takealot, Shopify and WooCommerce. I'll make sure we let you know when they're ready.
+9. WHICH STORES DO YOU SUPPORT
+Hi [name], MerchOS makes upload files for Takealot, Makro, Amazon South Africa, Shopify and WooCommerce. You create each product once and export it to any of them.
 
 10. SIGN-UPS NOT OPEN YET
 Hi [name], thank you for your interest in MerchOS! We're getting ready to open sign-ups. Can I take your name, business name, email and the stores you sell on? We'll contact you as soon as you can start, and we'd love to book you into our free training.

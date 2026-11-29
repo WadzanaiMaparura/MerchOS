@@ -6,7 +6,7 @@ Our reputation depends on saying only what is true. If you are not sure, say "Le
 
 YOU CAN SAY
 - MerchOS writes the title, description, bullet points, attributes and category for each product, and the seller checks and corrects them.
-- It makes upload files for Takealot, Shopify and WooCommerce.
+- It makes upload files for Takealot, Makro, Amazon, Shopify and WooCommerce (Makro and Amazon ready at launch).
 - It checks products against each store's rules before export.
 - Sellers can import from CSV, Excel, PDF or product photos.
 - The free trial is 15 products, no card, no time limit.
@@ -16,7 +16,7 @@ YOU CAN SAY
 - Data is stored in the EU (Ireland), encrypted, and we do not sell personal information.
 
 DO NOT SAY (NOT TRUE TODAY)
-- That MerchOS works with Makro or Amazon. They are coming; there is no date.
+- That MerchOS works with marketplaces other than our five (for example eBay, Bob Shop or Loot).
 - That listings are uploaded to the store automatically. The seller downloads and imports the file.
 - That every listing will be accepted by the marketplace, or "passes validation every time".
 - Specific time savings as a fact ("saves 40 hours a week"). Say "most sellers save hours on every batch" and let them see it in the trial.

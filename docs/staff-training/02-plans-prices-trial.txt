@@ -7,7 +7,7 @@ These are the figures on the pricing page. Quote only these. If a seller asks fo
 THE FREE TRIAL
 - 15 products free, once per business. Listing writing and corrections are included.
 - No credit card and no time limit.
-- Export to every supported store, unlimited team members, free training.
+- Export to all five stores (Takealot, Makro, Amazon, Shopify, WooCommerce), unlimited team members, free training.
 - When the 15 are used, the seller keeps them and can still edit and correct them. To add new products or write new listings, they choose a plan.
 - Deleting a trial product does not give a free slot back. A product that failed to create does not count.
 - One trial per business: we check email, phone and business name at sign-up.

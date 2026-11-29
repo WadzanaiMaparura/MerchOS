@@ -29,8 +29,7 @@ export interface RenderedEmail {
   text: string;
 }
 
-// Stores MerchOS makes export files for today (Makro and Amazon are coming).
-const MARKETPLACES = 'Takealot, Shopify and WooCommerce';
+const MARKETPLACES = 'Takealot, Makro, Amazon, Shopify and WooCommerce';
 
 function render(subject: string, preheader: string, body: string, unsubscribeUrl?: string): RenderedEmail {
   const html = plainEmail({ preheader, body, ...(unsubscribeUrl ? { unsubscribeUrl } : {}) });
@@ -166,7 +165,7 @@ export function tips(i: { siteUrl: string; firstName?: string | undefined }): Re
       ],
       [
         'One click, every marketplace',
-        'Export the same products as a Takealot loadsheet or a Shopify or WooCommerce import, without retyping anything.',
+        'Export the same products as a Takealot loadsheet, a Makro file, an Amazon file, or a Shopify or WooCommerce import, without retyping anything.',
       ],
     ]) +
     para('Tip: add the product barcode (EAN) when you have it. Marketplaces ask for it, and it helps avoid duplicate listings.') +

@@ -20,8 +20,7 @@ import {
 } from '../../shared/email/plain-email';
 import { formatNumber, longDate, type RenderedEmail } from './templates';
 
-// Stores MerchOS makes export files for today (Makro and Amazon are coming).
-const MARKETPLACES = 'Takealot, Shopify and WooCommerce';
+const MARKETPLACES = 'Takealot, Makro, Amazon, Shopify and WooCommerce';
 
 function render(subject: string, preheader: string, body: string, unsubscribeUrl?: string): RenderedEmail {
   const html = plainEmail({ preheader, body, ...(unsubscribeUrl ? { unsubscribeUrl } : {}) });

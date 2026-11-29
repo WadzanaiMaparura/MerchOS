@@ -1,9 +1,9 @@
-Title: Exports: Takealot, Shopify and WooCommerce files
+Title: Exports: making store upload files
 Category: product-guide
 Pinned: no
 ---
 HOW AN EXPORT WORKS
-1. On the Exports page, choose where the file is for: Takealot, Shopify or WooCommerce. (Makro and Amazon show "Coming soon".)
+1. On the Exports page, choose where the file is for: Takealot, Makro, Amazon, Shopify or WooCommerce. (Until launch, Makro and Amazon show "Coming soon"; this article will get their sections when they are ready.)
 2. Tick the products, up to 500 at a time. Sellers can also tick products on the Products page and press "Export selected".
 3. Choose the settings for that store.
 4. Press Check. Each product shows Ready or Needs fixing, with the reason.

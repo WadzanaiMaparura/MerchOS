@@ -280,7 +280,7 @@ export const pricingConfig: PricingConfig = {
     {
       question: 'Which marketplaces do you support?',
       answer:
-        'Takealot, Shopify and WooCommerce today, with Makro and Amazon South Africa following.',
+        'Takealot, Makro, Amazon South Africa, Shopify and WooCommerce.',
     },
     {
       question: 'Are prices in Rand?',

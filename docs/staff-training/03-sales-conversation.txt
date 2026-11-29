@@ -6,7 +6,7 @@ Goal of a first conversation: understand how they list today, show them the time
 
 1. QUESTIONS TO ASK FIRST
 Listen more than you talk. These tell you whether MerchOS fits and which plan.
-- Where do you sell today? (Takealot, your own Shopify or WooCommerce shop, others?)
+- Where do you sell today? (Takealot, Makro, Amazon, your own Shopify or WooCommerce shop, others?)
 - How many products do you list in a normal month? How many new ones?
 - Where does your product information come from? (supplier price lists, PDFs, photos, your own spreadsheet)
 - Who does the listing work today, and how long does a batch take?
@@ -25,7 +25,7 @@ Use a real product of theirs if you can.
 1. Add the product (or upload their supplier file).
 2. Press "Write my listing" and show the title, description, bullet points and category appearing.
 3. Show that every field can be corrected before approving.
-4. Open Exports: choose Takealot, Shopify or WooCommerce, press Check, show the Ready / Needs fixing list, download the file.
+4. Open Exports: choose the store they sell on, press Check, show the Ready / Needs fixing list, download the file.
 5. Point out: one product record, every store, no retyping.
 Keep it about their time and their rejections, not about technology.
 
@@ -40,7 +40,7 @@ MerchOS makes that person faster: they review and correct instead of writing fro
 MerchOS checks each product against the store's rules before export and tells the seller exactly what to fix. That reduces rejections. Never promise that every listing will be accepted.
 
 "Do you do Makro / Amazon?"
-Not yet. They are coming. Today we make files for Takealot, Shopify and WooCommerce. Do not give a date.
+Yes. MerchOS makes files for Takealot, Makro, Amazon, Shopify and WooCommerce. (Until launch, Makro and Amazon are still being finished; if a seller wants to try them in a demo before then, say they will be ready at launch.)
 
 "Can it upload straight into my store?"
 Not yet. The seller downloads the file and imports it in a few clicks. We show them how in training.

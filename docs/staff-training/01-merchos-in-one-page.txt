@@ -10,7 +10,7 @@ MerchOS turns a seller's product information (supplier spreadsheets, PDFs, photo
 The seller adds a product. MerchOS writes the title, description, bullet points, attributes and category. The seller checks and corrects them. MerchOS then builds the import file for the store.
 
 WHO IT IS FOR
-- Online sellers in South Africa who list on Takealot and run their own Shopify or WooCommerce shop.
+- Online sellers in South Africa who list on Takealot, Makro or Amazon, or run their own Shopify or WooCommerce shop.
 - Businesses with many products, or products that change often (new stock from suppliers every month).
 - Agencies that list products for several clients.
 
@@ -19,17 +19,20 @@ Sellers get product details in messy forms: supplier PDFs, WhatsApp photos, Exce
 
 WHAT THE SELLER GETS
 - Ready-written listings: title, description, bullet points, attributes and category, written for them. Corrections are included.
-- One product record, many stores: the same product becomes a Takealot loadsheet, a Shopify product CSV or a WooCommerce product CSV, without retyping.
+- One product record, many stores: the same product becomes a Takealot loadsheet, a Makro or Amazon file, or a Shopify or WooCommerce product CSV, without retyping.
 - Checks before upload: each product is marked Ready or Needs fixing against the store's rules, with plain reasons.
 - Import from what they already have: CSV, Excel, PDF or product photos, with duplicate detection.
 - Unlimited team members on every plan.
 - Free training, even before they pay.
 
-STORES WE SUPPORT TODAY
+STORES WE SUPPORT
+MerchOS makes upload files for five stores:
 - Takealot: loadsheet (Excel or CSV) for one Takealot category at a time.
+- Makro Marketplace.
+- Amazon South Africa.
 - Shopify: product CSV for Products > Import.
 - WooCommerce: product CSV for the built-in importer.
-- Makro and Amazon South Africa: coming. Do not promise a date.
+Makro and Amazon files will be ready before launch. Until then the Exports page shows them as "Coming soon".
 
 HOW IT WORKS (THE SELLER'S DAY)
 1. Add products: upload a supplier file or photos, or create a product by hand.
@@ -47,5 +50,5 @@ As of 28 November 2026:
 - New sign-ups are closed on merchos.co.za while we finish preparing for launch.
 - Online payment (checkout) is not switched on yet.
 - The free trial limit (15 products) is switched on.
-- Makro and Amazon exports are not available yet.
+- Makro and Amazon files are being finished and will be ready before launch.
 If someone wants to start now, take their details and tell them we will contact them when sign-ups open. Pass the lead to the team (see "From interested to signed up").
